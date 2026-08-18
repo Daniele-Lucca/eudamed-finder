@@ -4,7 +4,7 @@ import sys
 from eudamed_scraper import search_eudamed_by_udidi
 
 st.set_page_config(
-    page_title="EUDAMED UDI-DI Lookup", page_icon="🏥", layout="centered"
+    page_title="EUDAMED UDI-DI Finder", page_icon="🏥", layout="centered"
 )
 
 st.markdown(
